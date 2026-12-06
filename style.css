@@ -1,0 +1,23 @@
+/* Scaffold CSS awal — gaya dasar saja, bukan desain akhir Hari 7.
+   Kamu akan belajar dan mengubah gaya ini sendiri mulai Hari 3. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+header, main, footer {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section {
+  margin-top: 1.5rem;
+}
